@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="gdGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F4C81"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#gdGrad)"/>
+  <!-- QR / GearDesk emblem -->
+  <rect x="13" y="13" width="14" height="14" rx="3" fill="none" stroke="#FFFFFF" stroke-width="3.2"/>
+  <rect x="17.5" y="17.5" width="5" height="5" rx="1" fill="#FFFFFF"/>
+  <rect x="37" y="13" width="14" height="14" rx="3" fill="none" stroke="#FFFFFF" stroke-width="3.2"/>
+  <rect x="41.5" y="17.5" width="5" height="5" rx="1" fill="#FFFFFF"/>
+  <rect x="13" y="37" width="14" height="14" rx="3" fill="none" stroke="#FFFFFF" stroke-width="3.2"/>
+  <rect x="17.5" y="41.5" width="5" height="5" rx="1" fill="#FFFFFF"/>
+  <!-- Headset / Gear accent bottom-right -->
+  <circle cx="44" cy="44" r="7" fill="none" stroke="#FFFFFF" stroke-width="3.2"/>
+  <circle cx="44" cy="44" r="2.2" fill="#FFFFFF"/>
+</svg>
